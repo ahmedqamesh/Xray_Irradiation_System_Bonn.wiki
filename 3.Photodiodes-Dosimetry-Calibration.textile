@@ -7,5 +7,5 @@ The photodiodes are calibrated first using the X-ray irradiation machine (Seifer
 breakdown between the three diodes is observed. The available photodiodes have a characteristic dark
 current of the order of 1 nA at the full depletion of the diode V_dep =52 V.
 For more Information about the X-ray irradiation machine (Seifert RP149) at CERN See "Calibration Facility Description":http://proj-xraymic.web.cern.ch/proj-xraymic/
-## Diode Calibration Technique
+## *Diode Calibration Technique*
 The calibration procedure of the photodiodes can be summarized as follow.
