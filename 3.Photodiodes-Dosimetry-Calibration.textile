@@ -1,0 +1,11 @@
+In order to relate the ionizing radiation due to X-rays to its corresponding dose in rad, a radiation
+dosimetry technique has to be applied using a pre-calibrated silicon diode (where the corresponding
+dose rate per diode current is already known).
+For calibration, three photodiodes with an active area of 1 mm 2 and an effective collection depth of
+about 50 μm have been used (See "AXUVHS5 datasheet":https://optodiode.com/pdf/AXUVHS5.pdf ). Two unique properties of the photodiodes are used for the calibration. The first property is the absence of a surface dead region (See "AXUV Series":https://www.aptechnologies.co.uk/images/Data/ODC/AXUV-Series_Characteristics.pdf ). As a result, no recombination of photo-generated carriers in the doped n-region or at the silicon-silicon dioxide interface. This yields complete collection of the photo-generated carriers in 100% collection efficiency. The second property is the diode thickness which is very sensitive compared to the devices to be irradiated and cover the dynamic range for the dose rates of interest.
+The photodiodes are calibrated first using the X-ray irradiation machine (Seifert RP149) of the ESEME section at CERN. Before calibration, the IV curves for the three diodes have been recorded at 25^o C to determine , if the diode break-down is sufficiently high and the leakage current is low. For all measurements, a current limit of 1 μA was set and the voltage was ramped up, until the current limit was reached. A slight deviation of the observed
+breakdown between the three diodes is observed. The available photodiodes have a characteristic dark
+current of the order of 1 nA at the full depletion of the diode V_dep =52 V.
+For more Information about the X-ray irradiation machine (Seifert RP149) at CERN See "Calibration Facility Description":http://proj-xraymic.web.cern.ch/proj-xraymic/
+## Diode Calibration Technique
+The calibration procedure of the photodiodes can be summarized as follow.
