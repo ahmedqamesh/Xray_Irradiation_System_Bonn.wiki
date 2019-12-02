@@ -20,4 +20,4 @@ The procedure is repeated for the three photodiodes. Since the dose rate, corres
 tube current at each distance, is already known (From The calibration shown in "Calibration Facility Description":http://proj-xraymic.web.cern.ch/proj-xraymic/), a conversion factor (F) that yields the
 absorbed dose rate in the diode can be calculated if the diode current is known.<p align="center"><img src="https://latex.codecogs.com/gif.latex?F=\frac{\text{Dose&space;rate}[Mrad/h]}{\text{Diode&space;current}[\mu&space;A]}" width="200" title=""></p>
 The calibration results for the three photodiodes is as follow
-<p align="center"><img src="https://github.com/ahmedqamesh/Xray_Irradiation_System_Bonn/blob/master/images/diode_calibration.png" width="200" title=""></p>
+<p align="center"><img src="https://github.com/ahmedqamesh/Xray_Irradiation_System_Bonn/blob/master/images/diode_calibration.png" width="500" title=""></p>
