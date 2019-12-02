@@ -8,4 +8,16 @@ breakdown between the three diodes is observed. The available photodiodes have a
 current of the order of 1 nA at the full depletion of the diode V_dep =52 V.
 For more Information about the X-ray irradiation machine (Seifert RP149) at CERN See "Calibration Facility Description":http://proj-xraymic.web.cern.ch/proj-xraymic/
 ## *Diode Calibration Technique*
-The calibration procedure of the photodiodes can be summarized as follow.
+The calibration procedure of the photodiodes can be summarized as follow:
+### The photodiode was biased at −50 V.
+### The diode is then aligned with the X-ray beam center using a laser pointer.
+### The background is estimated by measuring diode current in the absence of X-rays inside the
+X-ray cabinet.
+### A calibration is made by measuring the diode current, at a given X-ray tube voltage of 40 kV
+with tube current of 50 mA and at different distances between photodiode and the tube (2, 3 and
+8 cm) at 22^o C.
+The procedure is repeated for the three photodiodes. Since the dose rate, corresponding to each
+tube current at each distance, is already known (From The calibration shown in "Calibration Facility Description":http://proj-xraymic.web.cern.ch/proj-xraymic/), a conversion factor (F) that yields the
+absorbed dose rate in the diode can be calculated if the diode current is known.<p align="center"><img src="https://latex.codecogs.com/gif.latex?F=\frac{\text{Dose&space;rate}[Mrad/h]}{\text{Diode&space;current}[\mu&space;A]}" width="200" title=""></p>
+The calibration results for the three photodiodes is as follow
+<p align="center"><img src="https://github.com/ahmedqamesh/Xray_Irradiation_System_Bonn/blob/master/images/diode_calibration.png" width="200" title=""></p>
